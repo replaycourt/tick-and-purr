@@ -27,4 +27,4 @@ No account, no network, no sign-in.
 
 - The app asks once for room data to find your floor, so that the table can stand on it. It has no network permission; nothing leaves the device.
 - Tested in the PICO Emulator.
-- Third-party parts are listed in [NOTICE.md](NOTICE.md).
+- The app itself: all rights reserved. Third-party parts are listed in [NOTICE.md](NOTICE.md); the Apache licence text here is only for the parts named there.
